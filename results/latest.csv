@@ -1,0 +1,218 @@
+code,name,region,last_year,rate
+ABW,Aruba,LCN,2014.0,1.93
+AFG,Afghanistan,MEA,2021.0,4.03
+AGO,Angola,SSF,2016.0,4.1
+ALB,Albania,ECS,2023.0,1.39
+AND,Andorra,ECS,2020.0,2.58
+ARE,United Arab Emirates,MEA,2022.0,0.69
+ARG,Argentina,LCN,2023.0,4.49
+ARM,Armenia,ECS,2023.0,2.21
+ASM,American Samoa,EAS,2018.0,25.54
+ATG,Antigua and Barbuda,LCN,2023.0,10.72
+AUS,Australia,EAS,2023.0,0.85
+AUT,Austria,ECS,2023.0,0.88
+AZE,Azerbaijan,ECS,2023.0,2.16
+BDI,Burundi,SSF,2016.0,5.65
+BEL,Belgium,ECS,2021.0,1.08
+BEN,Benin,SSF,2017.0,1.13
+BFA,Burkina Faso,SSF,2017.0,1.25
+BGD,Bangladesh,SAS,2018.0,2.34
+BGR,Bulgaria,ECS,2023.0,1.09
+BHR,Bahrain,MEA,2022.0,0.2
+BHS,"Bahamas, The",LCN,2022.0,32.2
+BIH,Bosnia and Herzegovina,ECS,2023.0,1.22
+BLR,Belarus,ECS,2019.0,2.38
+BLZ,Belize,LCN,2022.0,28.06
+BMU,Bermuda,NAC,2023.0,6.18
+BOL,Bolivia,LCN,2023.0,4.42
+BRA,Brazil,LCN,2023.0,19.28
+BRB,Barbados,LCN,2023.0,7.44
+BRN,Brunei Darussalam,EAS,2013.0,0.49
+BTN,Bhutan,SAS,2020.0,2.47
+BWA,Botswana,SSF,2021.0,11.37
+CAF,Central African Republic,SSF,2016.0,20.12
+CAN,Canada,NAC,2023.0,1.98
+CHE,Switzerland,ECS,2023.0,0.6
+CHI,Channel Islands,ECS,2010.0,0.0
+CHL,Chile,LCN,2023.0,6.35
+CHN,China,EAS,2020.0,0.5
+CIV,Côte d'Ivoire,SSF,,
+CMR,Cameroon,SSF,2022.0,6.76
+COD,"Congo, Dem. Rep.",SSF,,
+COG,"Congo, Rep.",SSF,,
+COL,Colombia,LCN,2023.0,24.91
+COM,Comoros,SSF,,
+CPV,Cabo Verde,SSF,2020.0,6.99
+CRI,Costa Rica,LCN,2023.0,17.75
+CUB,Cuba,LCN,2019.0,4.46
+CUW,Curaçao,LCN,2007.0,16.92
+CYM,Cayman Islands,LCN,2020.0,4.37
+CYP,Cyprus,ECS,2023.0,0.82
+CZE,Czechia,ECS,2023.0,0.77
+DEU,Germany,ECS,2023.0,0.91
+DJI,Djibouti,MEA,,
+DMA,Dominica,LCN,2023.0,27.06
+DNK,Denmark,ECS,2023.0,0.84
+DOM,Dominican Republic,LCN,2023.0,10.92
+DZA,Algeria,MEA,2023.0,1.16
+ECU,Ecuador,LCN,2023.0,45.72
+EGY,"Egypt, Arab Rep.",MEA,2017.0,1.31
+ERI,Eritrea,SSF,2012.0,15.61
+ESP,Spain,ECS,2023.0,0.69
+EST,Estonia,ECS,2023.0,1.54
+ETH,Ethiopia,SSF,2012.0,8.51
+FIN,Finland,ECS,2023.0,0.98
+FJI,Fiji,EAS,2023.0,2.06
+FRA,France,ECS,2023.0,1.34
+FRO,Faroe Islands,ECS,,
+FSM,"Micronesia, Fed. Sts.",EAS,2019.0,0.91
+GAB,Gabon,SSF,,
+GBR,United Kingdom,ECS,2021.0,1.12
+GEO,Georgia,ECS,2019.0,2.03
+GHA,Ghana,SSF,2022.0,1.83
+GIB,Gibraltar,ECS,2010.0,3.2
+GIN,Guinea,SSF,,
+GMB,"Gambia, The",SSF,,
+GNB,Guinea-Bissau,SSF,2017.0,1.12
+GNQ,Equatorial Guinea,SSF,,
+GRC,Greece,ECS,2023.0,0.84
+GRD,Grenada,LCN,2023.0,13.67
+GRL,Greenland,ECS,2016.0,5.35
+GTM,Guatemala,LCN,2023.0,23.37
+GUM,Guam,EAS,2019.0,4.33
+GUY,Guyana,LCN,2023.0,19.12
+HKG,"Hong Kong SAR, China",EAS,2023.0,0.38
+HND,Honduras,LCN,2023.0,31.44
+HRV,Croatia,ECS,2023.0,0.67
+HTI,Haiti,LCN,2023.0,41.15
+HUN,Hungary,ECS,2023.0,0.72
+IDN,Indonesia,EAS,2022.0,0.3
+IMN,Isle of Man,ECS,2015.0,1.2
+IND,India,SAS,2022.0,2.82
+IRL,Ireland,ECS,2023.0,0.65
+IRN,"Iran, Islamic Rep.",MEA,2014.0,2.38
+IRQ,Iraq,MEA,2013.0,9.46
+ISL,Iceland,ECS,2023.0,1.29
+ISR,Israel,MEA,2022.0,1.63
+ITA,Italy,ECS,2023.0,0.57
+JAM,Jamaica,LCN,2023.0,49.44
+JOR,Jordan,MEA,2023.0,0.99
+JPN,Japan,EAS,2023.0,0.23
+KAZ,Kazakhstan,ECS,2022.0,2.55
+KEN,Kenya,SSF,2022.0,4.87
+KGZ,Kyrgyz Republic,ECS,2020.0,1.75
+KHM,Cambodia,EAS,2011.0,1.82
+KIR,Kiribati,EAS,2012.0,7.12
+KNA,St. Kitts and Nevis,LCN,2023.0,64.16
+KOR,"Korea, Rep.",EAS,2023.0,0.48
+KWT,Kuwait,MEA,2020.0,0.25
+LAO,Lao PDR,EAS,,
+LBN,Lebanon,MEA,2020.0,2.24
+LBR,Liberia,SSF,2012.0,3.09
+LBY,Libya,MEA,,
+LCA,St. Lucia,LCN,2023.0,39.04
+LIE,Liechtenstein,ECS,2021.0,5.12
+LKA,Sri Lanka,SAS,2019.0,3.31
+LSO,Lesotho,SSF,2008.0,38.24
+LTU,Lithuania,ECS,2023.0,2.63
+LUX,Luxembourg,ECS,2022.0,1.53
+LVA,Latvia,ECS,2023.0,2.5
+MAC,"Macao SAR, China",EAS,2023.0,0.56
+MAF,St. Martin (French part),LCN,2016.0,26.9
+MAR,Morocco,MEA,2023.0,1.71
+MCO,Monaco,ECS,2001.0,3.08
+MDA,Moldova,ECS,2023.0,2.54
+MDG,Madagascar,SSF,,
+MDV,Maldives,SAS,2019.0,0.62
+MEX,Mexico,LCN,2023.0,24.86
+MHL,Marshall Islands,EAS,1994.0,4.19
+MKD,North Macedonia,ECS,2023.0,1.53
+MLI,Mali,SSF,,
+MLT,Malta,MEA,2023.0,0.56
+MMR,Myanmar,EAS,2023.0,2.58
+MNE,Montenegro,ECS,2023.0,0.79
+MNG,Mongolia,EAS,2023.0,5.92
+MNP,Northern Mariana Islands,EAS,,
+MOZ,Mozambique,SSF,2011.0,3.59
+MRT,Mauritania,SSF,2020.0,1.0
+MUS,Mauritius,SSF,2022.0,2.27
+MWI,Malawi,SSF,2012.0,1.78
+MYS,Malaysia,EAS,2023.0,0.73
+NAM,Namibia,SSF,2021.0,11.21
+NCL,New Caledonia,EAS,2009.0,3.11
+NER,Niger,SSF,2012.0,4.42
+NGA,Nigeria,SSF,2023.0,15.75
+NIC,Nicaragua,LCN,2021.0,11.35
+NLD,Netherlands,ECS,2023.0,0.69
+NOR,Norway,ECS,2023.0,0.72
+NPL,Nepal,SAS,2020.0,2.13
+NRU,Naoero,EAS,,
+NZL,New Zealand,EAS,2022.0,1.46
+OMN,Oman,MEA,2023.0,0.14
+PAK,Pakistan,MEA,2023.0,4.33
+PAN,Panama,LCN,2023.0,11.71
+PER,Peru,LCN,2021.0,8.6
+PHL,Philippines,EAS,2023.0,4.35
+PLW,Palau,EAS,2018.0,11.23
+PNG,Papua New Guinea,EAS,2010.0,9.34
+POL,Poland,ECS,2023.0,0.8
+PRI,Puerto Rico (US),LCN,2023.0,14.59
+PRK,"Korea, Dem. People's Rep.",EAS,,
+PRT,Portugal,ECS,2022.0,0.72
+PRY,Paraguay,LCN,2023.0,6.78
+PSE,West Bank and Gaza,MEA,2022.0,0.62
+PYF,French Polynesia,EAS,2009.0,0.37
+QAT,Qatar,MEA,2022.0,0.07
+ROU,Romania,ECS,2023.0,1.11
+RUS,Russian Federation,ECS,2021.0,6.77
+RWA,Rwanda,SSF,2020.0,3.61
+SAU,Saudi Arabia,MEA,2019.0,0.94
+SDN,Sudan,SSF,2008.0,5.15
+SEN,Senegal,SSF,2015.0,0.27
+SGP,Singapore,EAS,2023.0,0.07
+SLB,Solomon Islands,EAS,2008.0,3.73
+SLE,Sierra Leone,SSF,2020.0,2.22
+SLV,El Salvador,LCN,2022.0,7.9
+SMR,San Marino,ECS,2002.0,3.64
+SOM,"Somalia, Fed. Rep.",SSF,,
+SRB,Serbia,ECS,2023.0,1.31
+SSD,South Sudan,SSF,2012.0,13.98
+STP,São Tomé and Principe,SSF,2011.0,3.23
+SUR,Suriname,LCN,2023.0,6.52
+SVK,Slovak Republic,ECS,2023.0,1.12
+SVN,Slovenia,ECS,2023.0,0.57
+SWE,Sweden,ECS,2023.0,1.15
+SWZ,Eswatini,SSF,2021.0,12.51
+SXM,Sint Maarten (Dutch part),LCN,,
+SYC,Seychelles,SSF,2022.0,7.97
+SYR,Syrian Arab Republic,MEA,2010.0,2.06
+TCA,Turks and Caicos Islands,LCN,2022.0,76.34
+TCD,Chad,SSF,,
+TGO,Togo,SSF,,
+THA,Thailand,EAS,2011.0,4.79
+TJK,Tajikistan,ECS,2020.0,0.89
+TKM,Turkmenistan,ECS,2015.0,1.01
+TLS,Timor-Leste,EAS,2015.0,4.07
+TON,Tonga,EAS,2019.0,0.95
+TTO,Trinidad and Tobago,LCN,2022.0,40.44
+TUN,Tunisia,MEA,2020.0,4.69
+TUR,Türkiye,ECS,2023.0,3.23
+TUV,Tuvalu,EAS,2012.0,18.29
+TZA,Tanzania,SSF,2020.0,3.75
+UGA,Uganda,SSF,2023.0,8.97
+UKR,Ukraine,ECS,2021.0,3.78
+URY,Uruguay,LCN,2023.0,11.25
+USA,United States,NAC,2023.0,5.76
+UZB,Uzbekistan,ECS,2021.0,1.4
+VCT,St. Vincent and the Grenadines,LCN,2023.0,51.32
+VEN,"Venezuela, RB",LCN,2022.0,12.65
+VGB,British Virgin Islands,LCN,2006.0,8.17
+VIR,Virgin Islands (US),LCN,2012.0,49.86
+VNM,Viet Nam,EAS,2011.0,1.54
+VUT,Vanuatu,EAS,2020.0,0.33
+WSM,Samoa,EAS,2018.0,6.26
+XKX,Kosovo,ECS,2021.0,1.89
+YEM,"Yemen, Rep.",MEA,2013.0,5.81
+ZAF,South Africa,SSF,2022.0,43.72
+ZMB,Zambia,SSF,2015.0,5.2
+ZWE,Zimbabwe,SSF,2022.0,6.76

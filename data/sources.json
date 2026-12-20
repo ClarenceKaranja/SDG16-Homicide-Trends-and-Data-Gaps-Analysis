@@ -1,0 +1,38 @@
+[
+  {
+    "code": "VC.IHR.PSRC.P5",
+    "file": "data/raw/VC.IHR.PSRC.P5.zip",
+    "url": "https://api.worldbank.org/v2/en/indicator/VC.IHR.PSRC.P5?downloadformat=csv",
+    "world_bank_last_updated": "2026-12-16",
+    "retrieved": "2026-12-19",
+    "sha256": "8f20ff801cd63bf2485445e1d16b16afbdcc1374eff41b90d506cdd88d114451",
+    "licence": "CC BY 4.0"
+  },
+  {
+    "code": "VC.IHR.PSRC.FE.P5",
+    "file": "data/raw/VC.IHR.PSRC.FE.P5.zip",
+    "url": "https://api.worldbank.org/v2/en/indicator/VC.IHR.PSRC.FE.P5?downloadformat=csv",
+    "world_bank_last_updated": "2026-12-16",
+    "retrieved": "2026-12-20",
+    "sha256": "fa58780fdb2f190574c10d129ec26dc6c6389af487f8c385fbb31d3b5eacc1a0",
+    "licence": "CC BY 4.0"
+  },
+  {
+    "code": "VC.IHR.PSRC.MA.P5",
+    "file": "data/raw/VC.IHR.PSRC.MA.P5.zip",
+    "url": "https://api.worldbank.org/v2/en/indicator/VC.IHR.PSRC.MA.P5?downloadformat=csv",
+    "world_bank_last_updated": "2026-12-16",
+    "retrieved": "2026-12-20",
+    "sha256": "e30bef5eea4857d39bd14d1d5f936f9ad67f93a4cc5218e0a709790b4ef8efef",
+    "licence": "CC BY 4.0"
+  },
+  {
+    "code": "SP.POP.TOTL",
+    "file": "data/raw/SP.POP.TOTL.zip",
+    "url": "https://api.worldbank.org/v2/en/indicator/SP.POP.TOTL?downloadformat=csv",
+    "world_bank_last_updated": "2026-12-16",
+    "retrieved": "2026-12-19",
+    "sha256": "49c4d1d14aca1ec98f91ae420efcf8294f47455226e6cc0fb1d3fd58daba68bd",
+    "licence": "CC BY 4.0"
+  }
+]
